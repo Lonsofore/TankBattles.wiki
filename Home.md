@@ -21,3 +21,8 @@
 <a href="https://github.com/Lonsofore/TankBattles/wiki/%D1%81%D1%82%D1%80-8.-%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%BE%D1%80-%D0%BA%D0%B0%D1%80%D1%82.-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%B0%D1%80%D1%82%D1%8B-%D0%B8-%D0%B5%D1%91-%D1%81%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5.">Редактор карт. Создание карты и её сохранение.</a> - страница 8.
 
 <a href="https://github.com/Lonsofore/TankBattles/wiki/%D1%81%D1%82%D1%80-9.-%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%BE%D1%80-%D0%BA%D0%B0%D1%80%D1%82.-%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D0%B0%D1%80%D1%82%D1%8B.">Перед игрой</a> - страница 9.
+
+
+
+
+<a href="http://imgur.com/MmAIIaA"><img src="http://i.imgur.com/MmAIIaA.png" title="source: imgur.com" /></a>
