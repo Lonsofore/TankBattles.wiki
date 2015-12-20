@@ -23,7 +23,7 @@ server -Обеспечивает соединение между двух и б�
 
  `#!/bin/bash`
 
- `#This file will create server with next param.: tcp=2054,udp=2007,map=simple.map`
+ `#Этот файл запустит сервер с параметрами: tcp=2054,udp=2007,map=simple.map`
 
  `./server 2054 2007 simple.map`
 
