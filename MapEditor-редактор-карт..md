@@ -30,4 +30,4 @@ preview  рисует карту ( предварительный просмот
 
 block - содержит id блока.
 
-<a href="https://github.com/Lonsofore/TankBattles/wiki">Оглавление.</a>
+<a href="https://github.com/Lonsofore/TankBattles/wiki">Вернуться к оглавлению.</a>
