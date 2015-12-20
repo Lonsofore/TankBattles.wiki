@@ -8,4 +8,4 @@
 
 <a href="https://github.com/Lonsofore/TankBattles/wiki/TB_Server-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80.">Сервер</a> - страница 4.
 
-
+# Руководство пользователя.
