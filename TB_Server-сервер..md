@@ -15,14 +15,17 @@ server -Обеспечивает соединение между двух и б�
 
 для ОС Windows:
 
-REM Этот файл запустит сервер с параметрами: tcpпорт = 2054, udpпорт = 2007, карта = simple.map
-server.exe 2054 2007 simple.map
+`REM Этот файл запустит сервер с параметрами: tcpпорт = 2054, udpпорт = 2007, карта = simple.map`
+
+`server.exe 2054 2007 simple.map`
 
 для ОС Linux:
 
-#!/bin/bash
-#This file will create server with next param.: tcp=2054,udp=2007,map=simple.map
-./server 2054 2007 simple.map
+ `#!/bin/bash`
+
+ `#This file will create server with next param.: tcp=2054,udp=2007,map=simple.map`
+
+ `./server 2054 2007 simple.map`
 
 Для сборки необходима библиотека qt версии не менее 5.4.
 
