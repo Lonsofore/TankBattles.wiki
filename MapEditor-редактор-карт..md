@@ -29,3 +29,5 @@ mainwindow отвечает за создание формы, карты и её
 preview  рисует карту ( предварительный просмотр).
 
 block - содержит id блока.
+
+<a href="https://github.com/Lonsofore/TankBattles/wiki">Оглавление.</a>
