@@ -1,4 +1,3 @@
-# TankBattles
 
 <a href="http://imgur.com/fFWByLp"><img src="http://i.imgur.com/fFWByLp.jpg" title="source: imgur.com" /></a>
 
